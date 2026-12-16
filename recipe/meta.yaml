@@ -1,5 +1,5 @@
 {% set name = "voila" %}
-{% set version = "0.5.13" %}
+{% set version = "0.5.14" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: e7a01973b085888df9a0bf50207fc252f700675011a4d053ab1f94be219b55a7
+  sha256: 60c95f0bea95bc8abdb3690e0a2ecf0fe8f0cc9e6321c2f277f1427817284d72
 
 build:
   number: 0
